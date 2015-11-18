@@ -14,6 +14,6 @@ The code that uses ADAL JS to authenticate with Azure AD is located in the follo
 
 ### Snippets
 
-This sample is a repository of unified API (preview) code snippets that demonstrate how to work with Office 365 objects like mail, calendar, contacts, files, and user profile information.
+This sample is a repository of Microsoft Graph API (previously known as the Office 365 unified API) code snippets that demonstrate how to work with Office 365 objects like mail, calendar, contacts, files, and user profile information.
 
-The operations are grouped by tenant-level resource collections as defined by the [unified API schema](https://msdn.microsoft.com/en-us/office/office365/howto/office-365-unified-api-reference), i.e. users, groups, drives, and contacts. Each tenant-level resource collection has its own factory defined in *public/services* where you can see how the requests are constructed. Then the factories are called by *mainController.js* found in the *public/controllers* directory.
+Each tenant-level resource collection has its own factory defined in *public/services* where you can see how the requests are constructed. Then the factories are called by *mainController.js* found in the *public/controllers* directory.
